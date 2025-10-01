@@ -5,6 +5,6 @@ number of hours spent on developement.
 I will modify this tool to be more generally usable.
 
 # TODO:
-- Config from file
-- Command line args
-- Save report to file / show locally using flask
+- [ ] Config from file
+- [ ] Command line args
+- [ ] Save report to file / show locally using flask
